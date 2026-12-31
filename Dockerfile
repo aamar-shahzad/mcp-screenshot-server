@@ -5,7 +5,7 @@ FROM python:3.12-slim
 
 LABEL maintainer="MCP Screenshot Server Contributors"
 LABEL description="MCP server for screenshot capture and image annotation"
-LABEL version="0.1.0"
+LABEL version="0.1.1"
 
 # Install system dependencies for image processing and clipboard
 RUN apt-get update && apt-get install -y --no-install-recommends \
