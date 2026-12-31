@@ -172,7 +172,13 @@ def capture_screenshot(
             try:
                 from PIL import ImageGrab
 
-                if mode == "region" and all(v is not None for v in [x, y, width, height]):
+                if (
+                    mode == "region"
+                    and x is not None
+                    and y is not None
+                    and width is not None
+                    and height is not None
+                ):
                     bbox = (x, y, x + width, y + height)
                     screenshot = ImageGrab.grab(bbox=bbox)
                 else:
